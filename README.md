@@ -65,6 +65,6 @@ All diagnostic plots are saved in the [`visualizations/`](visualizations/) direc
 ```text
 ├── README.md                        # Project overview, methodology & setup guide
 ├── PhucHoang_notebook.ipynb         # Main Python notebook (modeling, calibration, SHAP, slice audit)
-├── PhucHoang_dryrun.pdf             # Presentation deck summarizing findings & guardrails
+├── Proactice telecom Customer Churn Predictoon             # Presentation deck summarizing findings & guardrails
 ├── visualizations/                  # Exported calibration and SHAP waterfall charts
 ├── PhucHoang_memo.pdf               # Executive memorandum on business strategy & ROI
