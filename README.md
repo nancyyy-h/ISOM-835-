@@ -58,8 +58,6 @@ All diagnostic plots are saved in the [`visualizations/`](visualizations/) direc
 | **SHAP — Confident Loyal** | `visualizations/03_shap_waterfall_confident_loyal.png` | Feature-level breakdown showing how long tenure and multi-year contracts anchor retention. |
 | **SHAP — Borderline Case** | `visualizations/visualizations/04_shap_waterfall_ambiguous.png` | Illustrates mixed signals (~0.50 probability) where short tenure is offset by sticky add-on services[cite: 9]. |
 
-*(Note: Fix typo in the 4th row path to `visualizations/04_shap_waterfall_ambiguous.png` when pasting.)*
-
 ---
 
 ## 5. Repository Structure
