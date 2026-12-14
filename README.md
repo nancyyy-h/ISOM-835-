@@ -63,8 +63,8 @@ All diagnostic plots are saved in the [`visualizations/`](visualizations/) direc
 ## 5. Repository Structure
 
 ```text
-├── README.md                        # Project overview, methodology & setup guide
-├── PhucHoang_notebook.ipynb         # Main Python notebook (modeling, calibration, SHAP, slice audit)
-├── Proactice telecom Customer Churn Predictoon             # Presentation deck summarizing findings & guardrails
-├── visualizations/                  # Exported calibration and SHAP waterfall charts
-├── PhucHoang_memo.pdf               # Executive memorandum on business strategy & ROI
+├── README                                           # Project overview, methodology & setup guide
+├── Notebook                                         # Main Python notebook (modeling, calibration, SHAP, slice audit)
+├── Proactice telecom Customer Churn Prediction      # Presentation deck summarizing findings & guardrails
+├── Visualizations                                   # Exported calibration and SHAP waterfall charts
+├── Memo                                             # Executive memorandum on business strategy & ROI
