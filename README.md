@@ -51,12 +51,12 @@ Instead of defaulting to a `0.50` classification cutoff, outreach thresholds are
 
 All diagnostic plots are saved in the [`visualizations/`](visualizations/) directory:
 
-| Visualization | File | What It Shows |
-| :--- | :--- | :--- |
+| Visualization | What It Shows |
+| :--- | :--- |
 | **Calibration Curve** | Compares predicted churn probabilities against observed churn rates to verify reliability for expected-value math. |
-| **SHAP — High Churn Risk** | `visualizations/02_shap_waterfall_confident_churn.png` | Feature-level breakdown showing how month-to-month contracts, short tenure, and higher monthly charges drive high risk[cite: 9]. |
-| **SHAP — Confident Loyal** | `visualizations/03_shap_waterfall_confident_loyal.png` | Feature-level breakdown showing how long tenure and multi-year contracts anchor retention. |
-| **SHAP — Borderline Case** | `visualizations/visualizations/04_shap_waterfall_ambiguous.png` | Illustrates mixed signals (~0.50 probability) where short tenure is offset by sticky add-on services[cite: 9]. |
+| **SHAP — High Churn Risk** | Feature-level breakdown showing how month-to-month contracts, short tenure, and higher monthly charges drive high risk[cite: 9]. |
+| **SHAP — Confident Loyal** | Feature-level breakdown showing how long tenure and multi-year contracts anchor retention. |
+| **SHAP — Borderline Case** | Illustrates mixed signals (~0.50 probability) where short tenure is offset by sticky add-on services[cite: 9]. |
 
 ---
 
